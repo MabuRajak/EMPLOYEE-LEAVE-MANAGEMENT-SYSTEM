@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+employee_leave.db
+.vscode/
+.idea/
